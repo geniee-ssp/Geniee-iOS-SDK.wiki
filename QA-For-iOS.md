@@ -14,7 +14,7 @@ A: Geniee 側から発行した枠の管理用IDです。
 
 ---
 
-Q: SDKに設定する`adSizeType`引数の種類の意味を教えてお願いします。
+Q: SDKに設定する`adSizeType`引数の種類の意味を教えて下さい。
 
 A: 引数の種類について、[広告サイズタイプの設定](https://github.com/geniee-ssp/Geniee-iOS-SDK/wiki/Banner-Integration-For-iOS)を参照お願いします。
 
