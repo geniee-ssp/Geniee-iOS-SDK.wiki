@@ -19,7 +19,7 @@ If it is not registered, please register AdsZone according to the "Manual for Me
 
 ## Login SSP Dashboard
 
-![image](images/login_screen.png)
+![image](images/sdk-man_english/sdk_man02.png)
 
 ## Go to Zone List Screen
 
