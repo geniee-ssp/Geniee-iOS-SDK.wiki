@@ -31,7 +31,7 @@ Click URL link of "WebSiteNames or AppNames" in Media List from Inventory.
 
 Click "About AdsTag" button in ZoneList.
 
-![image](images/admin-zonelist.png)
+![image](images/sdk-man_english/sdk_man01.png)
 
 "Your App ID" is AppID for SDK.
 
