@@ -1,61 +1,38 @@
-# Getting Started
+# Get AppID
 
-This guide explains how to install Geniee Ads SDK to iOS application.
+This Guide explains how to get AppID for SDK distribution on SSP Dashboard.
 
-Installation Steps :
+## Pre-Requisite
 
-1. Download Geniee iOS SDK  
-2. Add Xcode Project
+Media and Zone has to be registered on the SSP Dashboard
 
-## Download Geniee iOS SDK  
+- Media Registered
+- Zone Registered
 
-Download Geniee iOS SDK from the URL below;
+If it is not registered, please register AdsZone according to the "Manual for Media Company".
 
-- **[Geniee iOS SDK](https://github.com/geniee-ssp/Geniee-iOS-SDK/releases)**
+## Steps to Get AppID
 
-## Add Xcode Project
+1. Login SSP Dashboard
+2. Go into Inventory tab and Zone List
+3. Set up Ads-Tag 
 
-1. Unzip iOS Ads SDK
+## Login SSP Dashboard
 
-2. Add Ads SDK framework  
-Right-click the project-icon in project explore in Xcode and  
-add `GNAdSDK.framework` from [Add Files to.. ]
-![image](images/add-sdk.png)
+![image](images/login_screen.png)
 
-3. Add Framework  
-You will need to add some optional and mandatory frameworks to your Xcode project to make sure the SDK works properly. 
-Open the project setting and choose [Build Phases]->[Link Binary With Libraries] and add frameworks below:
-    - `UIkit.framework`
-    - `AdSupport.framework`
-    - `CoreGraphics.framework`
-    - `CoreLocation.framework`
-    - `CoreTelephony.framework`
-    - `libxml2.dylib`
-    - `SystemConfiguration.framework`
-    - `AVFoundation.framework`
-    - `AudioToolbox.framework`
-    - `CoreFoundation.framework`
-    - `CoreMedia.framework`
-    - `QuartzCore.framework`
-    - `MessageUI.framework`
-    - `Foundation.framework`
+## Go to Zone List Screen
 
-4. Add network library (Reachability);
-    1. No need to add, if Reachability is already included in project or another library.
-    2. Add Reachability.h, Reachability.m under libs if Reachability is not used.
+Click URL link of "WebSiteNames or AppNames" in Media List from Inventory.
 
-5. Add XML analyze library (KissXML)
-    1. No need to add, if KissXML is already installed or in another library.
-    2. Import .h and .m files of KissXML in libs to project.
-    3. Add libxml2.dylib framework to project
-    4. Add `-lxml2` to [Build Settings]->[Other Linker Flags].
-    5. Add `${SDKROOT}/usr/include/libxml2` to [Build Settings]->[Header Search Paths].
+![image](images/sdk-man_english/sdk_man01.png)
 
-6. Using ARC（Automatic Reference Countint）
-    1. Enable the ARC option if project does not use ARC.
-    2. Choose the target and add `-fobjc-arc` to [Build Settings]->[Linking]->[Other Linker Flags].
+## Set up Ads-Tag Windows
 
-7. Disable change the Bitcode
-    1. If you are using a version of the Ad SDK less than V.2.1.3, disable change of the "Enable Bitcode" projects in Xcode7.  
-    2. To change, please select a target in the project root, and set "No" to  
-       "Build Settings" → "Build Options" → "Enable Bitcode".
+Click "About AdsTag" button in ZoneList.
+
+![image](images/admin-zonelist.png)
+
+"Your App ID" is AppID for SDK.
+
+![image](images/admin-appid.png)
