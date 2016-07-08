@@ -25,11 +25,11 @@ If it is not registered, please register AdsZone according to the "Manual for Me
 
 Click URL link of "WebSiteNames or AppNames" in Media List from Inventory.
 
-![image](images/sdk-man_english/sdk_man01.png)
+![image](images/sdk-man_english/sdk_man02.png)
 
 ## Set up Ads-Tag Windows
 
-Click "About AdsTag" button in ZoneList.
+Click "Get App ID" button in ZoneList.
 
 ![image](images/sdk-man_english/sdk_man01.png)
 
