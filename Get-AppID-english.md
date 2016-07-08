@@ -35,4 +35,4 @@ Click "About AdsTag" button in ZoneList.
 
 "Your App ID" is AppID for SDK.
 
-![image](images/admin-appid.png)
+![image](images/sdk-man_english/sdk_man03.png)
