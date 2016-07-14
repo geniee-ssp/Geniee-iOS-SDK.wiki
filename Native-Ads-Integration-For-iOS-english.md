@@ -64,7 +64,6 @@ Received native ads is return by an array of `GNNativeAd` arguments.
 You can use the `zoneID` field of `GNNativeAd` to determine which ad has been received.
 The number of elements in the array `GNNativeAd` :
     - one : Set up one APP_ID when Initialize `GNNativeAdRequest`
-    - Multiple : Set up Multiple APP_ID when Initialize `GNNativeAdRequest`
 
 8. Set up delegate to nil, when instance of `GNNativeAdRequest` is released.
     ```objc
@@ -111,16 +110,6 @@ The number of elements in the array `GNNativeAd` :
     {
         NSLog(@"TableViewController: didFailToReceiveAdsWithError : %@.", [error localizedDescription]);
     }
-    ```
-
-## Get multiple Ad at the same time
-
-- You can set up multiple APP_ID to get multiple ad at the same time.
-- It is possible to get maximze 10 Ads at the same time.
-- Separate multiple APP_ID by comma, Do not put SPACE between APP_ID.
-
-    ```objc
-    _nativeAdRequest = [[GNNativeAdRequest alloc] initWithID:@"APPID1,APPID2,APPID3,...,APPID10"];
     ```
 
 ## Rendering Native Ad
