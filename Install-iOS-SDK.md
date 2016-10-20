@@ -19,6 +19,7 @@
 
 2. 広告SDKフレームワークを追加します。  
 Xcodeのプロジェクトエクスプローラーのプロジェクトアイコンを右クリックし、［Add Files to.. ］より、`GNAdSDK.framework` を追加します。  
+「Build Settings」→「Framework Search Paths」に`GNAdSDK.framework`のパスを設定します。  
 ![image](images/add-sdk.png)
 
 3. 必要なフレームワークを追加します。  
