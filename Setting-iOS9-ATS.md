@@ -1,5 +1,7 @@
 # iOS9のATS設定
 
+### V.2.1.6 以降のバージョンの広告SDKを使用する場合、ATSを無効にする設定（ATSの設定手順）は不要です。
+
 このガイドでは、新しいアプリでiOS9から導入した「App Transport Security（ATS）」の設定手順を説明します。
 
 「ATS」とは、アプリやWEB上でのセキュアな接続のために利用できる機能で、  
@@ -15,4 +17,3 @@
 `NSAllowsArbitraryLoads` (Boolean)
 
 ![image](images/info_plist_ats.png)
-
