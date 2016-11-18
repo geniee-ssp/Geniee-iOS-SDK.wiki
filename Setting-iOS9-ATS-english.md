@@ -1,5 +1,7 @@
 # Setting ATS for iOS9
 
+### If you are using a later version V.2.1.6 of the Ads SDK, disabling the ATS is not required.  
+
 This guide explains the configuration procedure of iOS9 with the new app "App Transport Security (ATS)".
 
 Function of ATS is to secure connection on App and Web. 
