@@ -257,7 +257,7 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
     ```objc
     - (void)scrollViewDidScroll:(UIScrollView *)scrollView
     {
-        [_nativeAdRequest loadAds];
+         [_nativeAdRequest loadAds] or [_nativeAdRequest multiLoadAds];
     }
     ```
 
