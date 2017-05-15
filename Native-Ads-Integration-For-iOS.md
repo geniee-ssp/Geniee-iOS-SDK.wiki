@@ -37,7 +37,7 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
 
 4. `GNNativeAdRequest` のインスタンスを初期化します。
     ```objc
-    _nativeAdRequest = [[GNNativeAdRequest alloc] initWithID:@"YOUR_SSP_APP_ID"];
+    _nativeAdRequest = [[GNNativeAdRequest sharedMenager] initWithID:@"YOUR_SSP_APP_ID"];
     ```
 
 5. `GNNativeAdRequest`のdelegateを設定します。  
@@ -48,9 +48,17 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
     ```
 
 6. ネイティブ広告をロードします。
-    ```objc
-    [_nativeAdRequest loadAds];
-    ```
+ - 単一広告取得する場合は下記メソッドで広告をロードして下さい
+
+```objc
+[_nativeAdRequest loadAds];
+```
+ - 複数広告を取得する場合は下記メソッドで広告をロードして下さい
+
+```objc
+[_nativeAdRequest multiLoadAds];
+```
+
 
 7. `GNNativeAdRequestDelegate`プロトコルの実装  
 `GNNativeAdRequestDelegate`のコールバック関数を実装し、  
@@ -89,9 +97,9 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
     - (void)viewDidLoad {
         [super viewDidLoad];
 
-        _nativeAdRequest = [[GNNativeAdRequest alloc] initWithID:@"YOUR_SSP_APP_ID"];
+        _nativeAdRequest = [[GNNativeAdRequest shardManager] initWithID:@"YOUR_SSP_APP_ID"];
         _nativeAdRequest.delegate = self;
-        [_nativeAdRequest loadAds];
+        [_nativeAdRequest multiLoadAds];
     }
 
     - (void)nativeAdRequestDidReceiveAds:(NSArray*)nativeAds
@@ -233,16 +241,23 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
 ## ネイティブ広告の再取得
 
 - 新しい広告表示には、ネイティブ広告を再取得する必要があります。
+ - 単一広告取得する場合は下記メソッドで広告をロードして下さい
 
-    ```objc
-    [_nativeAdRequest loadAds];
-    ```
+```objc
+[_nativeAdRequest loadAds];
+```
+ - 複数広告を取得する場合は下記メソッドで広告をロードして下さい
+
+```objc
+[_nativeAdRequest multiLoadAds];
+```
+
 
 - UITableViewControllerの実装例：
     ```objc
     - (void)scrollViewDidScroll:(UIScrollView *)scrollView
     {
-        [_nativeAdRequest loadAds];
+         [_nativeAdRequest loadAds] or [_nativeAdRequest multiLoadAds];
     }
     ```
 
