@@ -189,6 +189,27 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
         return cell;
     }
     ```
+- 広告オプトアウトの表示
+広告を表示する際にoptout情報を実装して下さい。
+オプトアウト変数はGNNativeAd.hインスタンスからアクセス可能です。
+
+|  名前       |   型   |  内容               |
+|-----------------|-------|--------------------------|
+ optout_text | NString | オプトアウト情報
+ optout_image_url | NString | オプトアウト画像URL
+ optout_url | NString | オプトアウトページURL
+
+サンプルコード
+```objective-c
+NString *optout_text = nativeAd.optout_text;
+NString *optout_image_url = nativeAd.optout_image_url;
+NString *optout_url = nativeAd.optout_url;
+```
+- 広告のオプトアウトのクリック
+ 
+「optout_url」内容が設定した場合、オプトアウトの文字、画像がクリックされた際に、「optout_url」を外部ブラウザで実行して下さい。
+広告にオプトアウト情報が設定されていない場合はoptout_url が空で返却される場合があります。 
+
 
 - UITableViewController実装例のイメージ
 
