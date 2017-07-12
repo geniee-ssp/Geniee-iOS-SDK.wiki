@@ -187,6 +187,31 @@ When Setting is information of native ad in dashboard below :
     }
     ```
 
+- You can refer to GNNativeAd.h class to know opt-out information.
+
+|  Name       |   Type   |   Data   |
+|-----------------|-------|--------------------------|
+  optout_text | NString | Text for displaying opt-out information 
+  optout_image_url | NString | URL of Opt-out image 
+  optout_url | NString |  URL of Opt-out page 
+
+- Get opt-out information from SDK
+You can use instance of GNNativeAd.h nativeAd to access opt-out information
+
+``` objective-c
+NString *optout_text = nativeAd.optout_text;
+NString *optout_image_url = nativeAd.optout_image_url;
+NString *optout_url = nativeAd.optout_url;
+```
+
+- Fire click for Opt-out
+When User clicks to open Opt-out page for setting information, you will open optout_url from your Application
+
+Note: Sometime optout_url can be empty (It means this Ad not support to setup optout information)
+
+
+
+
 - Image of UITableViewController
 
     ![image](images/native-ads-sample.png)
