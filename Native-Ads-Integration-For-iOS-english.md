@@ -42,6 +42,11 @@ Class for iOS Native Ad
     _nativeAdRequest = [[GNNativeAdRequest sharedManager] initWithID:@"YOUR_SSP_APP_ID"];
     ```
 
+   - multiAd Example for using Initialize API
+   ```objc
+    _nativeAdRequest = [[GNNativeAdRequest sharedManager] initWithID:@"YOUR_SSP_APP_ID,YOUR_SSP_APP_ID2,...."];
+    ```
+
 5. Set up `GNNativeAdRequest` delegate
 Notice result of native ad loading event through the delegate.
 Set the instance of `GNNativeAdRequestDelegate` to this delegate.
