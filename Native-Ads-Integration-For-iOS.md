@@ -39,8 +39,10 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
     ```objc
     _nativeAdRequest = [[GNNativeAdRequest sharedMenager] initWithID:@"YOUR_SSP_APP_ID"];
     ```
+
    - 複数広告表示　初期化例
- ```objc
+
+    ```objc
     _nativeAdRequest = [[GNNativeAdRequest sharedMenager] initWithID:@"YOUR_SSP_APP_ID,YOUR_SSP_APP_ID2,.."];
     ```
 
