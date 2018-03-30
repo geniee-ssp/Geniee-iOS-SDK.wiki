@@ -27,6 +27,7 @@
 #### Implementation of Advertising SDK
   - [[Interstitial Ads|Interstitial-Integration-For-iOS-english]]
   - [[Native Ads|Native-Ads-Integration-For-iOS-english]]
+  - [[Banner Ads|Banner-Integration-For-iOS-english]]
 
 
 #### Optimization Ads Delivery
