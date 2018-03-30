@@ -6,6 +6,7 @@
   - [[iOS9のATS設定|Setting-iOS9-ATS]]
 
 #### 広告SDKの実装
+  - [[バナー広告|Banner-Integration-For-iOS]]
   - [[インタースティシャル広告|Interstitial-Integration-For-iOS]]
   - [[ネイティブ広告|Native-Ads-Integration-For-iOS]]
 
