@@ -30,8 +30,8 @@ Cocoapodsで導入していただいた場合、この手順での導入は不�
 # Adapterの導入
 
 - Maio SDK Adapter をドラッグアンドドロップでプロジェクトにコピーして追加してください。
-- adapter/Maio/GNSAdapterMaioRewardVideoAd.h
-- adapter/Maio/GNSAdapterMaioRewardVideoAd.m
+- rewardMediation/Maio/GNSAdapterMaioRewardVideoAd.h
+- rewardMediation/Maio/GNSAdapterMaioRewardVideoAd.m
 
 
 
