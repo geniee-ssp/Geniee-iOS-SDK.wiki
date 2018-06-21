@@ -15,16 +15,16 @@ Geniee SDK をプロジェクトにインストールする必要があります
 以下よりアドネットワークのリンクから導入方法を参照して下さい。
 
 | アドネットワーク　　　　　　　　　　　　　 | 検証済みバージョン　　　　|
-	|:-----------|------------:|
-	| [maio](RewardVideo-Ads-Integration-ADNW-Maio-For-Android) | 1.3.0 |
-	| [AppLovin](RewardVideo-Ads-Integration-ADNW-Applovin-For-Android) | 5.0.1 | 
-	| [Unity Ads](RewardVideo-Ads-Integration-ADNW-UnityAds-For-Android) | 2.2.1 | 
-	| [AdColony](RewardVideo-Ads-Integration-ADNW-AdColony-For-Android) | 3.3.4 | 
-	| [CAReward](RewardVideo-Ads-Integration-ADNW-CAReward-For-Android) | 2.0.0 | 
-	| [Tapjoy](RewardVideo-Ads-Integration-ADNW-Tapjoy-For-Android) | 11.12.2 | 
-	| [Vungle](RewardVideo-Ads-Integration-ADNW-Vungle-For-Android) | 6.2.0 | 
-	| [Nend](RewardVideo-Ads-Integration-ADNW-Nend-For-Android) | 4.0.6 | 
-	| [AMoAd](https://github.com/geniee-ssp/RewardVideo-Ads-Integration-ADNW-Amoad-For-Android) | 5.2.1 | 
+|:-----------|------------:|
+| [maio](RewardVideo-Ads-Integration-ADNW-Maio-For-Android) | 1.3.0 |
+| [AppLovin](RewardVideo-Ads-Integration-ADNW-Applovin-For-Android) | 5.0.1 | 
+| [Unity Ads](RewardVideo-Ads-Integration-ADNW-UnityAds-For-Android) | 2.2.1 | 
+| [AdColony](RewardVideo-Ads-Integration-ADNW-AdColony-For-Android) | 3.3.4 | 
+| [CAReward](RewardVideo-Ads-Integration-ADNW-CAReward-For-Android) | 2.0.0 | 
+| [Tapjoy](RewardVideo-Ads-Integration-ADNW-Tapjoy-For-Android) | 11.12.2 | 
+| [Vungle](RewardVideo-Ads-Integration-ADNW-Vungle-For-Android) | 6.2.0 | 
+| [Nend](RewardVideo-Ads-Integration-ADNW-Nend-For-Android) | 4.0.6 | 
+| [AMoAd](https://github.com/geniee-ssp/RewardVideo-Ads-Integration-ADNW-Amoad-For-Android) | 5.2.1 | 
 
 
 
