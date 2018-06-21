@@ -24,7 +24,7 @@ Geniee SDK をプロジェクトにインストールする必要があります
 | [Tapjoy](RewardVideo-Ad-Integration-ADNW-Tapjoy-For-iOS) | 11.12.2 | 
 | [Vungle](RewardVideo-Ad-Integration-ADNW-Vungle-For-iOS) | 6.2.0 | 
 | [Nend](RewardVideo-Ad-Integration-ADNW-Nend-For-iOS) | 4.0.6 | 
-| [AMoAd](https://github.com/geniee-ssp/RewardVideo-Ads-Integration-ADNW-Amoad-For-iOS) | 5.2.1 | 
+| [AMoAd](https://github.com/geniee-ssp/RewardVideo-Ad-Integration-ADNW-Amoad-For-iOS) | 5.2.1 | 
 
 
 
