@@ -23,10 +23,14 @@ Cocoapodsで導入していただいた場合、この手順での導入は不�
 
 RewardVideoAd-Adnw-SDKS.zipを解凍します。
 applovin SDK フォルダをドラッグアンドドロップでプロジェクトにコピーして追加してください。
+
 libAppLovinSdk.aのフォルダのパスをTarget > Build Settings> Library Search Pathsに追加してください。
+
 applovin SDK Adapter をドラッグアンドドロップでプロジェクトにコピーして追加してください。
+
 adapter/AppLovin/GNSAdapterAppLovinRewardVideoAd.h
 adapter/AppLovin/GNSAdapterAppLovinRewardVideoAd.m
+
 必要なフレームワークを Build Phases > Link Binary With Libraries に追加してください。
 - AdSupport.framework
 - AVFoundation.framework
