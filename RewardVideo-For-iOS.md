@@ -34,4 +34,16 @@ GNSRequest.h
 GNSRewardVideoAd.h
 GNSRewardVideoAdDelegate.h
 
+## ATS設定
+Xcodeプロジェクトの<app name> Info.plistファイルに以下を追加してください：
+```
+<key>NSAppTransportSecurity</key>
+<dict>
+  <key>NSAllowsLocalNetworking</key>
+  <true/>
+  <key>NSAllowsArbitraryLoads</key>
+  <true/>
+</dict>
+```
+
 
