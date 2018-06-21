@@ -43,7 +43,7 @@ adapter/AppLovin/GNSAdapterAppLovinRewardVideoAd.m
 
 # Adapterの導入
 
-- Maio SDK Adapter をドラッグアンドドロップでプロジェクトにコピーして追加してください。
+- AppLovin SDK Adapter をドラッグアンドドロップでプロジェクトにコピーして追加してください。
 - rewardMediation/AppLovin/GNSAdapterAppLovinRewardVideoAd.h
 - rewardMediation/AppLovin/GNSAdapterAppLovinRewardVideoAd.m
 
