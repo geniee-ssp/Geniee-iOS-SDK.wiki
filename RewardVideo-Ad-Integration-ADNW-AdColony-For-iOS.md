@@ -21,13 +21,21 @@ Cocoapodsで導入していただいた場合、この手順での導入は不�
 <details><summary>手動導入手順はこちら</summary>
 
 RewardVideoAd-Adnw-SDKS.zipを解凍します。
+
 AdColony SDK framework をドラッグアンドドロップでプロジェクトにコピーして追加してください。
+
 AdColony.framework
+
 AdColony.frameworkのフォルダのパスをTarget > Build Settings> Framework Search Pathsに追加してください。
+
 AdColony SDK Adapter をドラッグアンドドロップでプロジェクトにコピーして追加してください。
+
 adapter/AdColony/GNSAdapterAdColonyRewardVideoAd.h
+
 adapter/AdColony/GNSAdapterAdColonyRewardVideoAd.m
+
 必要なフレームワークを Build Phases > Link Binary With Libraries に追加してください。
+```
 libz.1.2.5.tbd
 AdColony.framework
 AdSupport.framework (Set to Optional)
@@ -45,6 +53,7 @@ Social.framework (Set to Optional)
 StoreKit.framework (Set to Optional)
 SystemConfiguration.framework
 WebKit.framework (Set to Optional)
+```
 
 
 </details>
