@@ -22,11 +22,11 @@ Cocoapodsで導入していただいた場合、この手順での導入は不�
 <details><summary>手動導入手順はこちら</summary>
 
 - RewardVideoAd-Adnw-SDKS.zipを解凍します。
-      2. VungleSDK.embeddedframework フォルダーをドラッグアンドドロップでプロジェクトにコピーして追加してください。
+- VungleSDK.embeddedframework フォルダーをドラッグアンドドロップでプロジェクトにコピーして追加してください。
 - VungleSDK.embeddedframework フォルダー
-      3.  VungleSDK.frameworkのフォルダのパスをTarget > Build Settings> Framework Search Pathsに追加してください。
+- VungleSDK.frameworkのフォルダのパスをTarget > Build Settings> Framework Search Pathsに追加してください。
 
-      5. 必要なフレームワークを Build Phases > Link Binary With Libraries に追加してください。
+- 必要なフレームワークを Build Phases > Link Binary With Libraries に追加してください。
 ```
 AdSupport.framework
 AudioToolbox.framework
