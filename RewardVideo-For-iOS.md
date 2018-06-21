@@ -28,6 +28,13 @@ Geniee SDK をプロジェクトにインストールする必要があります
 
 ## サンプルプロジェクト
 
+Objective-C
+
+https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/sample/use_cocoapods/objectivec
+
+Swift
+
+https://github.com/geniee-ssp/Geniee-iOS-SDK/tree/master/sample/use_cocoapods/swift
 
 
 ## クラスとプロトコル
