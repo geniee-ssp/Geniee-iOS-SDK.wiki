@@ -4,9 +4,21 @@
 
 インストール手順:
 
-1. Geniee SDK のダウンロード
-2. Xcode プロジェクトの追加
+1. Cocoapodsでの導入
+2. Geniee SDK のダウンロード
+3. Xcode プロジェクトの追加
 
+## Cocoapodsでの導入
+
+Podfileに下記行を記述して下さい
+
+```
+pod 'Geniee-iOS-SDK', :git => 'https://github.com/geniee-ssp/Geniee-iOS-SDK.git', :branch => 'master'
+```
+
+## 手動での導入(非推奨)
+
+<details><summary>手動導入手順はこちら</summary>
 ## Geniee SDK のダウンロード
 
 以下の URL から Geniee iOS SDK をダウンロードします。
@@ -56,3 +68,5 @@ Xcodeのプロジェクトエクスプローラーのプロジェクトアイコ
 7. Bitcode を無効に変更します。
     1. V.2.1.3 未満のバージョンの広告SDKを使用する場合、Xcode7でプロジェクトの「Enable Bitcode」を無効に変更します。
     2. 変更には、プロジェクトルートでターゲットを選択し、「Build Settings」→「Build Options」→「Enable Bitcode」に"No"を設定します。
+
+</details>
