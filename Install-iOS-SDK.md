@@ -19,6 +19,7 @@ pod 'Geniee-iOS-SDK', :git => 'https://github.com/geniee-ssp/Geniee-iOS-SDK.git'
 ## 手動での導入(非推奨)
 
 <details><summary>手動導入手順はこちら</summary>
+
 ## Geniee SDK のダウンロード
 
 以下の URL から Geniee iOS SDK をダウンロードします。
