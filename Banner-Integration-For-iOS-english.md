@@ -37,13 +37,17 @@ iOS banner ad delivery use these following classes;
     GNAdView *_adView;
     ```
 
-4. Initialise `GNAdView` instance
+4. Initialise `GNAdView` instance<br>
     ```objc
-    _adView = [[GNAdView alloc] adSizeType:GNAdSizeTypeSmall, appID:@"YOUR_SSP_APP_ID"];
+    _adView = [[GNAdView alloc]                                    adSizeType:GNAdSizeTypeSmall appID:@"YOUR_SSP_APP_ID"];
     ```
-initWithFrame parameter sets Advertising screen layout area.
-adSizeType parameter set Advertising size type.
-"YOUR_SSP_APP_ID" set ManagementID of AdvertisingZone on Geniee.
+   <br>or<br>
+    ```objc
+    _adView = [[GNAdView alloc] initWithFrame:CGRectMake(0, 20, 320, 50) adSizeType:GNAdSizeTypeSmall appID:@"YOUR_SSP_APP_ID"];
+    ```<br>
+initWithFrame parameter sets Advertising screen layout area.<br>
+adSizeType parameter set Advertising size type.<br>
+"YOUR_SSP_APP_ID" set ManagementID of AdvertisingZone on Geniee.<br>
 
 5. Set delegate of `GNAdView`
 The banner advertisement processing cycle event will be notified via the delegate.
