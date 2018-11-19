@@ -39,8 +39,7 @@ iOS banner ad delivery use these following classes;
 
 4. Initialise `GNAdView` instance
     ```objc
-    _adView = [[GNAdView alloc] initWithFrame:CGRectMake(0, 20, 320, 50)
-                                   adSizeType:GNAdSizeTypeSmall appID:@"YOUR_SSP_APP_ID"];
+    _adView = [[GNAdView alloc] adSizeType:GNAdSizeTypeSmall, appID:@"YOUR_SSP_APP_ID"];
     ```
 initWithFrame parameter sets Advertising screen layout area.
 adSizeType parameter set Advertising size type.
@@ -227,9 +226,7 @@ Select target from Project Root, and set `<ProjectName>-Bridging-Header.h` to ã€
 
     class MyViewController: UIViewController, GNAdViewDelegate {
 
-        var _adView : GNAdView = GNAdView(frame: CGRectMake(0, 20, 320, 50),
-                                     adSizeType:GNAdSizeTypeSmall,
-                                          appID:"YOUR_SSP_APP_ID")
+        var _adView : GNAdView = GNAdView(adSizeType:GNAdSizeTypeSmall, appID:"YOUR_SSP_APP_ID")
 
         override func viewDidLoad() {
             super.viewDidLoad()
