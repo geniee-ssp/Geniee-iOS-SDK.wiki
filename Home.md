@@ -22,6 +22,7 @@
 #### 導入サポート
   - [[よくある質問(Ｑ＆Ａ)|QA-For-iOS]]
   - [[Debugログ出力|Debug-Log-For-iOS]]
+  - [[SDKのバージョン確認|Confirm-SDK-Version]]
 
 ## English
 
@@ -47,3 +48,4 @@
 #### Support Get Starting
   - [[Frequently Asked Questions(Q&A)|QA-For-iOS-english]]
   - [[Output Debug logs|Debug-Log-For-iOS-english]]
+  - [Confirm SDK Version|[Confirm-SDK-Version-english]]

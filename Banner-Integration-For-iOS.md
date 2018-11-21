@@ -38,13 +38,13 @@ iOS バナー広告配信には、下記クラスを使用します。
 
 4. `GNAdView` のインスタンスを初期化します。<br>
     ```objc
-    _adView = [[GNAdView alloc]                                    adSizeType:GNAdSizeTypeSmall appID:@"YOUR_SSP_APP_ID"];
+    _adView = [[GNAdView alloc]                                    initWithAdSizeType:GNAdSizeTypeSmall appID:@"YOUR_SSP_APP_ID"];
     ```
    <br>or<br>
     ```objc
     _adView = [[GNAdView alloc] initWithFrame:CGRectMake(0, 20, 320, 50) adSizeType:GNAdSizeTypeSmall appID:@"YOUR_SSP_APP_ID"];
     ```<br>
-initWithFrameパラメータは、広告の画面配置領域を設定します。  <br>
+initWithAdSizeType,initWithFrameパラメータは、広告の画面配置領域を設定します。  <br>
 adSizeTypeパラメータは、広告のサイズタイプを設定します。  <br>
 YOUR_SSP_APP_IDは、Geniee内での枠の管理IDを設定します。<br>
 

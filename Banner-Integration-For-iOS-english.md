@@ -39,13 +39,13 @@ iOS banner ad delivery use these following classes;
 
 4. Initialise `GNAdView` instance<br>
     ```objc
-    _adView = [[GNAdView alloc]                                    adSizeType:GNAdSizeTypeSmall appID:@"YOUR_SSP_APP_ID"];
+    _adView = [[GNAdView alloc]                                    initWithAdSizeType:GNAdSizeTypeSmall appID:@"YOUR_SSP_APP_ID"];
     ```
    <br>or<br>
     ```objc
     _adView = [[GNAdView alloc] initWithFrame:CGRectMake(0, 20, 320, 50) adSizeType:GNAdSizeTypeSmall appID:@"YOUR_SSP_APP_ID"];
     ```<br>
-initWithFrame parameter sets Advertising screen layout area.<br>
+initWithAdSizeType,initWithFrame parameter sets Advertising screen layout area.<br>
 adSizeType parameter set Advertising size type.<br>
 "YOUR_SSP_APP_ID" set ManagementID of AdvertisingZone on Geniee.<br>
 
