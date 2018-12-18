@@ -10,10 +10,13 @@
   - [[インタースティシャル広告|Interstitial-Integration-For-iOS]]
   - [[ネイティブ広告|Native-Ads-Integration-For-iOS]]
   - [[動画リワード | RewardVideo-For-iOS]]
+  - [[全画面インタースティシャル | FullscreenInterstitial-For-iOS]]
+
 
 #### 第三者SDKの広告配信
   - [[GoogleMobileAd SDK経由のGeniee広告配信(バナー)|Geniee-Mediation-Banner-Integration-For-iOS-AdManager]]
   - [[GoogleMobileAd SDK経由のGeniee広告配信(動画リワード)|Geniee-Mediation-Integration-For-iOS-DoubleClick]]
+  - [[GoogleMobileAd SDK経由のGeniee広告配信(全画面インタースティシャル)|Geniee-Mediation-Interstitial-Integration-For-iOS-DoubleClick]]
 
 
 #### 広告配信の最適化
@@ -36,10 +39,12 @@
   - [[Native Ads|Native-Ads-Integration-For-iOS-english]]
   - [[Banner Ads|Banner-Integration-For-iOS-english]]
   - [[RewardVideo|RewardVideo-For-iOS-english]]
+  - [[FullscreenInterstitial|FullscreenInterstitial-For-iOS-english]]
 
 #### Ad delivery of the third party SDK
   - [[Geniee ad delivery via GoogleMobileAd SDK(Banner)|Geniee-Mediation-Banner-Integration-For-iOS-AdManager-english]]
   - [[Geniee ad delivery via GoogleMobileAd SDK(RewardVideo)|Geniee-Mediation-Integration-For-iOS-DoubleClick-english]]
+  - [[Geniee ad delivery via GoogleMobileAd SDK(FullscreenInterstitial)|Geniee-Mediation-Interstitial-Integration-For-iOS-DoubleClick-english]]
 
 
 #### Optimization Ads Delivery
