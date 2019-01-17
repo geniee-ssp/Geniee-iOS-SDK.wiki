@@ -19,12 +19,6 @@ Podfileに以下を記述します。
 ```
 pod 'Geniee-DFP-Mediation-Adapter'
 ```
-
-- ナビゲータエリアより"Pods/***.xcconfig" を選択する。  
-  "OTHER_LDFLAGS" から -framework "GoogleMobileAds" を削除する。
-- ナビゲータエリアよりプロジェクトを選択し、"TARGETS" -> "Build Settings" を選択する。  
-  "Other Linker Flags" から "GoogleMobileAds" を削除する。
-
 #### 手動で導入する
 <details><summary>手動導入手順はこちら</summary>
 GNAdDFPRewardMediationAdapter をダウンロードします。  
@@ -36,6 +30,11 @@ GNAdDFPRewardMediationAdapter.framework をドラッグアンドドロップで�
 ナビゲータエリアよりプロジェクトを選択し、"TARGET" -> "General" を選択する。  
 "Embedded Binaries" へ　"GNAdDFPRewardMediationAdapter.framework" を追加する。
 </details>
+
+- ナビゲータエリアより"Pods/***.xcconfig" を選択する。  
+  "OTHER_LDFLAGS" から -framework "GoogleMobileAds" を削除する。
+- ナビゲータエリアよりプロジェクトを選択し、"TARGETS" -> "Build Settings" を選択する。  
+  "Other Linker Flags" から "GoogleMobileAds" を削除する。
 
 ### Geniee SDK の追加
 Geniee SDK のインストールは、下記スタートガイドから行ってください。
