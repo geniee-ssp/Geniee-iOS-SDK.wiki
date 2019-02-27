@@ -29,6 +29,7 @@
   - [[よくある質問(Ｑ＆Ａ)|QA-For-iOS]]
   - [[Debugログ出力|Debug-Log-For-iOS]]
   - [[SDKのバージョン確認|Confirm-SDK-Version]]
+  - [[バックグラウンド音楽の継続再生について|Background-Sound-For-iOS]]
 
 **[[English|Home]]**  
 **Start Guide**
@@ -60,3 +61,4 @@
   - [[Frequently Asked Questions(Q&A)|QA-For-iOS-english]]
   - [[Output Debug logs|Debug-Log-For-iOS-english]]
   - [[Confirm SDK Version|Confirm-SDK-Version-english]]
+  - [[On continued playback of background music|Background-Sound-For-iOS-english]]
