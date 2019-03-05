@@ -26,7 +26,10 @@ Refer to the installation method from the link below.
 | [AppLovin](FullscreenInterstitial-Ad-Integration-ADNW-Applovin-For-iOS-english) | 5.0.1 | 
 | [Nend](FullscreenInterstitial-Ad-Integration-ADNW-Nend-For-iOS-english) | 5.0.2 | 
 | [Zucks](FullscreenInterstitial-Ad-Integration-ADNW-Zucks-For-iOS-english) | 4.7.8 | 
-
+| [Tapjoy](FullscreenInterstitial-Ad-Integration-ADNW-Tapjoy-For-iOS-english) | 12.0.0 | 
+| [UnityAds](FullscreenInterstitial-Ad-Integration-ADNW-UnityAds-For-iOS-english) | 2.3.0 | 
+| [Vungle](FullscreenInterstitial-Ad-Integration-ADNW-Vungle-For-iOS-english) | 6.2.0 | 
+| [i-mobile](FullscreenInterstitial-Ad-Integration-ADNW-Imobile-For-iOS-english) | 2.0.29 | 
 ## Sample project
 
 Objective-C
