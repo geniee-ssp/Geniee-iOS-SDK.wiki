@@ -395,13 +395,25 @@ NString *optout_url = nativeAd.optout_url;
     // mute設定
     [videoView setMuted:YES]
     // mute設定取得
-    [videoView getMuted]; // true or false, default true
-    // 動画ファイルの横幅
-    int *width = [videoView getMediaFileWidth]; // 1600
-    // 動画ファイルの縦幅
-    int *height = [videoView getMediaFileHeight]; // 900
-    // 動画ファイルのアスペクト比
-    float *aspect = [videoView getMediaFileAspect]; // 1.777..
+    [videoView getMuted]; // true or false, default true    
+    // muteボタン表示状態設定
+    [videoView setVisibilityMuteButton:YES];
+    // muteボタン表示状態取得
+    [videoView getVisibilityMuteButton]; // true or false, default true
+    // プログレスバー表示状態設定
+    [videoView setVisibilityProgressbar:YES];
+    // プログレスバー表示状態取得
+    [videoView getVisibilityProgressbar]; // true or false, default true
+    // 動画の横幅取得
+    int width = [videoView getMediaFileWidth]; // 1600
+    // 動画の縦幅取得
+    int height = [videoView getMediaFileHeight]; // 900
+    // 動画のアスペクト比取得
+    float aspect = [videoView getMediaFileAspect]; // 1.777..
+    // 動画の総秒数取得
+    float duration = [videoView getDuration]; // 30.000
+    // 現在の再生秒数取得
+    float playTime = [videoView getCurrentposition]; // 15.000
  ```
 
 ### 端末回転時でも引続き動画を再生する方法
@@ -441,6 +453,12 @@ NString *optout_url = nativeAd.optout_url;
 ### 複数動画について
 - 動画表示についてはメモリ負荷を理由に1画面に1つを推奨しております。
 - 不要となった動画インスタンスは開放を推奨しております。
+
+### 動画のレギュレーション
+動画広告についてadvertiserとoptout-urlの表示は
+必ず行ってください。
+アプリの特性上、表示させたくないなどの理由がある場合は
+Geniee担当者にご相談ください。
 
 ## SwiftからiOS SDK の利用について
 

@@ -394,12 +394,24 @@ To distribute multiple native ads, use the `GNSNativeVideoPlayerView` informatio
     [videoView setMuted:YES]
     // get the mute
     [videoView getMuted]; // true or false, default true
-    // Width of video size
-    int *width = [videoView getMediaFileWidth]; // 1600
-    // Height of video size
-    int *height = [videoView getMediaFileHeight]; // 900
-    // aspect of video size
-    float *aspect = [videoView getMediaFileAspect]; // 1.777..
+    // Set the visibility of mute button
+    [videoView setVisibilityMuteButton:YES];
+    // Get the visibility of mute button
+    [videoView getVisibilityMuteButton]; // true or false, default true
+    // Set the visibility of progress bar
+    [videoView setVisibilityProgressbar:YES];
+    // Get the visibility of progress bar
+    [videoView getVisibilityProgressbar]; // true or false, default true
+    // Get the width of video size
+    int width = [videoView getMediaFileWidth]; // 1600
+    // Get the Height of video size
+    int height = [videoView getMediaFileHeight]; // 900
+    // Get the total time of seconds of video
+    float aspect = [videoView getMediaFileAspect]; // 1.777..
+    // Get the duration of seconds of video
+    float duration = [videoView getDuration]; // 30.000
+    // Get the current play time of seconds
+    float playTime = [videoView getCurrentposition]; // 15.000
  ```
 
 ### How to continue to play videos even when the terminal rotates
@@ -439,6 +451,9 @@ As for movie native, the movie area stops playing according to the ratio of the 
 ### About multiple videos
 - For movie display, we recommend one memory per screen due to memory load.
 - It is recommended to release unnecessary video instances.
+
+### Regulation of video advertisement
+About video advertisement advertiser and optout-url display Please be sure to go. If there are reasons such as not wanting to display due to the characteristics of the application Please consult Geniee representative.
 
 ## Integration Ads SDK in Swift
 
